@@ -1,0 +1,8 @@
+uvicorn[standard]
+langchain
+openai
+chromadb
+sentence-transformers
+PyPDF2
+gradio
+requests
